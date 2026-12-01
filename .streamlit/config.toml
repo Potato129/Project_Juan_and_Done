@@ -1,0 +1,23 @@
+# Juan and Done: Streamlit settings (read automatically when you run Streamlit from this folder).
+
+[server]
+# headless = true skips Streamlit's first-run "Email:" onboarding prompt that stalled the old launch.
+# The terminal still prints the Local URL; the Windows launcher opens the browser for you.
+headless = true
+runOnSave = false
+
+[browser]
+gatherUsageStats = false
+serverAddress = "localhost"
+
+[client]
+toolbarMode = "minimal"
+showSidebarNavigation = false
+
+[theme]
+base = "light"
+primaryColor = "#0038A8"
+backgroundColor = "#F7EDD8"
+secondaryBackgroundColor = "#FFFBF2"
+textColor = "#1F1A14"
+font = "sans serif"
